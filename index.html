@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <form id="contact-form" novalidate>
+            <h1>Contact Us</h1>
+            <div class="name-group">
+                <div class="form-control">
+                    <label for="first-name">
+                        First Name <span aria-hidden="true">*</span>
+                    </label>
+                    <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    required
+                    aria-required="true"/>
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-control">
+                    <label for="last-name">
+                        Last Name <span aria-hidden="true">*</span>
+                    </label>
+                    <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    required
+                    aria-required="true"/>
+                    <small class="error-message"></small>
+                </div>
+            </div>
+
+            <div class="form-control">
+                <label for="email">
+                    Email Address <span aria-hidden="true">*</span>
+                </label>
+                <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                aria-required="true"/>
+                <small class="error-message"></small>
+            </div>
+
+            <fieldset class="form-control">
+                <legend>
+                    Query Type <span aria-hidden="true">*</span>
+                </legend>
+                
+                <div class="radio-options">
+                    <label class="radio-card">
+                        <input
+                        type="radio"
+                        name="queryType"
+                        value="general"
+                        required/>
+                        <span>General Enquiry</span>
+                    </label>
+
+                    <label class="radio-card">
+                       <input
+                       type="radio"
+                       name="queryType"
+                       value="support"
+                       />
+                       <span>Support Request</span>
+                    </label>
+                </div>
+
+                <small class="error-message"></small>
+            </fieldset>
+
+            <div class="form-control">
+                <label for="message">
+                    Message <span aria-hidden="true">*</span>
+                </label>
+
+                <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                aria-required="true"
+                ></textarea>
+
+                <small class="error-message"></small>
+            </div>
+
+            <div class="form-control checkbox-control">
+                <label>
+                    <input
+                    type="checkbox"
+                    id="consent"
+                    name="consent"
+                    required
+                    />
+                    I consent to being contacted by the team <span aria-hidden="true">*</span>
+                </label>
+
+                <small class="error-message"></small>
+            </div>
+
+            <button type="submit">Submit</button>
+
+            <div class="success-message hidden">
+                <strong>Message Sent</strong>
+                <p>Thanks for completing the form. We'll be in touch soon!</p>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
